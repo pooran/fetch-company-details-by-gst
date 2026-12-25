@@ -1,0 +1,5 @@
+requests
+pypdf
+Pillow
+# optional, for the browser mode of the GST portal step:
+# playwright
